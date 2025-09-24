@@ -1,0 +1,11 @@
+[
+  {
+    "paths": [
+      "face_expression_model-shard1"
+    ],
+    "weights": {
+      "dense1": { "kernel": [256, 128], "bias": [128] },
+      "dense2": { "kernel": [128, 6], "bias": [6] }
+    }
+  }
+]
